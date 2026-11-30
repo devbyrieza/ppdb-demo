@@ -2423,7 +2423,7 @@ export default function PendaftarDetailPage() {
                     Riwayat Penyakit
                   </p>
                   <div className="p-3 bg-red-50 text-red-900 rounded-[24px] border border-red-100 min-h-[60px]">
-                    {pendaftar.hobi ||
+                    {pendaftar.riwayat_penyakit ||
                       "Tidak ada riwayat penyakit yang dilaporkan"}
                   </div>
                 </div>
