@@ -205,7 +205,7 @@ export default function KepribadianTestPage() {
   }
 
   return (
-    <div className="max-w-4xl mx-auto p-[24px_28px] md:p-6 pb-32">
+    <div className="max-w-4xl mx-auto p-[24px_28px] md:p-6 pb-32" data-exam-active="true">
       <div ref={topRef} />
       
       {pendaftarId && (
