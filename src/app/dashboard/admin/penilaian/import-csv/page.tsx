@@ -29,7 +29,7 @@ export default function ImportCsvPage() {
     <div className="p-6 max-w-4xl mx-auto space-y-8">
       <div>
         <h1 className="text-3xl font-bold text-gray-900 tracking-tight flex items-center gap-3">
-          <FileSpreadsheet className="w-8 h-8 text-indigo-600" />
+          <FileSpreadsheet className="w-8 h-8 text-primary-600" />
           Import Massal (CSV)
         </h1>
         <p className="text-gray-500 mt-1">
@@ -48,9 +48,9 @@ export default function ImportCsvPage() {
         </div>
       </div>
 
-      <form onSubmit={handleUpload} className="bg-white p-8 rounded-3xl shadow-xl shadow-indigo-900/5 border border-gray-100 text-center space-y-6">
-        <div className="border-2 border-dashed border-indigo-200 bg-indigo-50/50 rounded-2xl p-10 transition hover:bg-indigo-50">
-          <UploadCloud className="w-16 h-16 text-indigo-400 mx-auto mb-4" />
+      <form onSubmit={handleUpload} className="bg-white p-8 rounded-3xl shadow-xl shadow-primary-900/5 border border-gray-100 text-center space-y-6">
+        <div className="border-2 border-dashed border-primary-200 bg-primary-50/50 rounded-2xl p-10 transition hover:bg-primary-50">
+          <UploadCloud className="w-16 h-16 text-primary-400 mx-auto mb-4" />
           <h3 className="text-lg font-bold text-gray-800">Tarik & Lepas File CSV di Sini</h3>
           <p className="text-gray-500 text-sm mt-2 mb-6">atau klik tombol di bawah untuk mencari file di komputer Anda</p>
           
@@ -63,7 +63,7 @@ export default function ImportCsvPage() {
           />
           <label 
             htmlFor="file-upload"
-            className="px-6 py-3 bg-white border border-indigo-200 text-indigo-600 font-semibold rounded-xl cursor-pointer hover:bg-indigo-50 transition shadow-sm inline-block"
+            className="px-6 py-3 bg-white border border-primary-200 text-primary-600 font-semibold rounded-xl cursor-pointer hover:bg-primary-50 transition shadow-sm inline-block"
           >
             Pilih File .CSV
           </label>
@@ -78,7 +78,7 @@ export default function ImportCsvPage() {
 
         <button 
           type="submit"
-          className="w-full py-4 bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold text-lg rounded-xl hover:from-indigo-700 hover:to-purple-700 shadow-lg shadow-indigo-500/30 transition transform hover:-translate-y-0.5"
+          className="w-full py-4 bg-gradient-to-r from-primary-600 to-secondary-600 text-white font-bold text-lg rounded-xl hover:from-primary-700 hover:to-secondary-700 shadow-lg shadow-primary-500/30 transition transform hover:-translate-y-0.5"
         >
           Proses Import Kelulusan Massal
         </button>
