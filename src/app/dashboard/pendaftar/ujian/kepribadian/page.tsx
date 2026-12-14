@@ -7,6 +7,7 @@ import { useRouter } from "next/navigation";
 import { KEPRIBADIAN_QUESTIONS } from "@/lib/questions";
 import { CheckCircle, Loader2, ArrowLeft, AlertCircle } from "lucide-react";
 import Swal from "sweetalert2";
+import ExamProctor from "@/components/exam/ExamProctor";
 
 export default function KepribadianTestPage() {
   const router = useRouter();
@@ -206,6 +207,7 @@ export default function KepribadianTestPage() {
 
   return (
     <div className="max-w-4xl mx-auto p-[24px_28px] md:p-6 pb-32" data-exam-active="true">
+      <ExamProctor />
       <div ref={topRef} />
       
       {pendaftarId && (
