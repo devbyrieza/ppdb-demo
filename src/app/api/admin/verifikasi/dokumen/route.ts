@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { notifyDocumentVerified } from "@/lib/wablas";
 import { getServerSession } from "@/lib/session";
 import { logAdminAction } from "@/lib/audit";
+import { syncPendaftarStatus } from "@/lib/status-sync";
 import {
   enqueueWhatsapp,
   buildMessageJadwalLangsungTersedia,
@@ -374,6 +375,11 @@ export async function PATCH(request: NextRequest) {
         }
       }
     }
+
+    // Sinkronkan status terakhir setelah transisi verifikasi/penolakan di atas.
+    // Jangan dipanggil sebelum blok transisi, karena dapat menaikkan status lebih dulu
+    // sehingga notifikasi otomatis "jadwal tersedia / belum" tidak pernah terkirim.
+    await syncPendaftarStatus(dokumen.pendaftar_id);
 
     return NextResponse.json({ success: true, data: dokumen });
   } catch (error) {
